@@ -1,6 +1,6 @@
 # Flower classification
 
-I compared six models across five flower species. A pretrained Vision Transformer achieved 98.15% test accuracy, compared with 74.91% for my best convolutional model.
+I compared six models on 865 flower photos. A pretrained Vision Transformer correctly identified 849 flowers, compared with 648 for my best convolutional network.
 
 [View the project on my website](https://www.kshitijdesai.com/projects/flower-classification)
 
